@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pumpkin Perfect Meme Piker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="images/pumpkin.png" alt="">
+        <div class="title">
+            <h2>Pumpkin's Purrfect...</h2>
+            <h1>Meme Picker</h1>
+        </div>
+    </header>
+    <main>
+        <h3>Select Your Current Emotion</h3>
+        <div class="emotion_sec">
+            <div class="emotion_radio" id="emotion_radio"></div>
+            <div class="gifs_only" id="gifs_only">
+                <label for="gifs">Animated GIFs only</label>
+                <input type="checkbox" id="gifs">
+            </div>
+
+            <button class="get_image" id="get_image">Get image</button>
+        </div>
+    </main>
+
+    <div class="meme_modal" id="meme_modal">
+        <button class="close" id="close">X</button>
+        <div class="cat_modal" id="cat_modal"></div>
+    </div>
+    
+    <script src="index.js" type="module"></script>
+</body>
+</html>
