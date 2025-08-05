@@ -1,1 +1,0 @@
-# Pumpkin-Perfect-Meme-Piker
